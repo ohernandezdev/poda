@@ -14,7 +14,13 @@ Paste this to your agent, in the root of the repo:
 Read https://raw.githubusercontent.com/ohernandezdev/poda/v1/skills/poda/SKILL.md and apply it to this repo.
 ```
 
-Or install it as a skill: copy `skills/poda` into `.claude/skills/` (this repo only) or `~/.claude/skills/` (all your repos) and ask for `/poda`.
+Or install it as a skill (Claude Code, Codex, Cursor and others):
+
+```
+npx skills add ohernandezdev/poda
+```
+
+or copy `skills/poda` into `.claude/skills/` (this repo only) or `~/.claude/skills/` (all your repos), then ask for `/poda`.
 
 It works on a new branch, never touches security rules or human approvals, never pushes or merges, and asks before running any measurement sessions (how many, which permissions, estimated cost).
 
